@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: 10px;
+    flex-direction: column;
+    gap: 10vh;
+    min-height: 100vh;
+    height: 100vh;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
+    background: #8a9a5b;
+    color: rgb(0, 0, 0);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: auto;
+    text-align: auto;
+}

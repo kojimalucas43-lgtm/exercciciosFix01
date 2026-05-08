@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10vh;
+    min-height: 100vh;
+    height: 100vh;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
+    background: #95f1fd;
+    color: rgb(0, 0, 0);
+    font-family: "Borel", cursive;
+    margin-top: auto;
+    text-align: center;
+}

@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: 10px;
+    flex-direction: column;
+    gap: 10vh;
+    min-height: 100vh;
+    height: 100vh;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_nK667Bjji7nKwOKpbc6z9VXoI3hXXXDPtA&s') no-repeat;
+    background-size: cover;
+    color: rgb(0, 0, 0);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: auto;
+    text-align: left;
+    font-size: 5dvh;
+}
